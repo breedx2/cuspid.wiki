@@ -13,6 +13,7 @@ Some animation/effects ideas:
 
 Other notes/todos:
 
+* be able to control animation speed externally (animation tick)
 * Convert every image to grayscale on load
 * Switch between stretch and aspect constrained blitting
 * OSC control _into_ the server pushed to the client
