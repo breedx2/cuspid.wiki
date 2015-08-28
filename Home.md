@@ -9,6 +9,7 @@ Some animation/effects ideas:
 * image sequences
 * image train
 * random walk box
+* stutter zoom (random increase/decrease amt)
 * support for mp4/web video
 
 Other notes/todos:
